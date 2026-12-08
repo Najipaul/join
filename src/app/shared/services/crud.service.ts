@@ -4,8 +4,8 @@ import { createClient } from '@supabase/supabase-js';
 @Service()
 export class CrudService {
     supabase = createClient(
-        'https://rkjgcmzrhlmpbfapwvza.supabase.co',
-        'sb_publishable_V4B66HpLZWJy9CzHT3Licg_WhntLnHS',
+        'https://dovoxqhbecypxtkffhiw.supabase.co',
+        'sb_publishable_1YmbQBfcrTtb828WPAN0vA_uEimrO2c',
     );
 
     // #region Methods
